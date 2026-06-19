@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-inter), sans-serif;
+  
+  --color-cream: #F8F5EF;
+  --color-beige: #E6DED1;
+  --color-gold: #B58A55;
+  --color-gold-dark: #8A6843;
+  --color-charcoal: #1F1F1F;
+}
+
+:root {
+  --background: #F8F5EF;
+  --foreground: #1F1F1F;
+  --primary: #B58A55;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F5EF;
+}
+::-webkit-scrollbar-thumb {
+  background: #B58A55;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8A6843;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Premium Glassmorphism */
+.glassmorphism {
+  background: rgba(248, 245, 239, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(181, 138, 85, 0.1);
+}
+
+/* Golden Gradient Text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #B58A55 0%, #8A6843 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Swiper styling override for premium feel */
+.swiper-pagination-bullet-active {
+  background: #B58A55 !important;
+}
